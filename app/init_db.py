@@ -3,6 +3,7 @@ from sqlalchemy import inspect, text
 
 from .db import Base, engine
 from . import models  # noqa: F401  (registers the tables)
+from . import routes_erg  # noqa: F401  (registers erg_requests)
 
 # Columns added after the first install. create_all does not alter existing tables.
 _ADDED = {
